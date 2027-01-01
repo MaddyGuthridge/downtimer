@@ -12,7 +12,8 @@
         "types": [
             "node"
         ],
-        "moduleResolution": "node",
+        "moduleResolution": "nodenext",
+        "module": "nodenext",
         "noImplicitAny": true,
         "noUnusedLocals": true,
         "sourceMap": true,
