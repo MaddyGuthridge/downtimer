@@ -43,10 +43,8 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.2",
-    "@eslint/eslintrc": "^3.3.1",
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.6.1",
-    "@types/uuid": "^11.0.0",
     "@vitest/coverage-v8": "^5.0.3",
     "eslint": "^10.0.2",
     "execa": "^10.2.1",
@@ -63,5 +61,8 @@
   },
   "engines": {
     "node": ">=22.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
